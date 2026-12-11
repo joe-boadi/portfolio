@@ -1,5 +1,4 @@
 "use client";
-
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { motion } from "framer-motion";
@@ -41,8 +40,8 @@ export default function About() {
         >
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">About Me</h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            I'm a passionate frontend developer with over 3+ years of experience
-            creating modern, responsive, and user-friendly web applications.
+            I'm a passionate software developer with over 5 years of experience creating modern,
+            responsive, and user-friendly web and mobile applications.
           </p>
         </motion.div>
 
@@ -56,21 +55,19 @@ export default function About() {
             <h3 className="text-2xl font-semibold mb-6">My Journey</h3>
             <div className="space-y-4 text-muted-foreground">
               <p>
-                I started my journey in web development during my Computer
-                Science and Engineering studies, where I discovered my passion
-                for creating intuitive user interfaces and seamless user
-                experiences.
+                I started my journey in software development during my Computer Science and
+                Engineering studies, where I discovered my passion for creating intuitive user
+                interfaces and seamless user experiences.
               </p>
               <p>
-                Over the years, I've worked with various technologies and
-                frameworks, specializing in Vue.js, Nuxt.js, React, and Next.js.
-                I'm particularly interested in performance optimization,
-                accessibility, and modern development practices.
+                Over the years, I've worked with various technologies and frameworks, specializing
+                in React / React Native, Next.js, Vue.js, Nuxt.js - Javascript/TypeScript and C#.
+                I'm particularly interested in performance optimization, accessibility, and modern
+                development practices.
               </p>
               <p>
-                When I'm not coding, you can find me contributing to open-source
-                projects, playing a piano, or exploring the latest trends in web
-                development.
+                When I'm not coding, you can find me contributing to open-source projects, playing a
+                piano, or exploring the latest trends in web development.
               </p>
             </div>
 
@@ -78,11 +75,11 @@ export default function About() {
               <h4 className="text-lg font-semibold mb-3">Current Focus</h4>
               <div className="flex flex-wrap gap-2">
                 <Badge variant="secondary">TypeScript</Badge>
-                <Badge variant="secondary">Vue 3</Badge>
-                <Badge variant="secondary">React 18</Badge>
-                <Badge variant="secondary">Next.js 15</Badge>
-                <Badge variant="secondary">Nuxt 3</Badge>
-                <Badge variant="secondary">Tailwind CSS</Badge>
+                <Badge variant="secondary">c#</Badge>
+                <Badge variant="secondary">Python</Badge>
+                <Badge variant="secondary">React.js / React Native</Badge>
+                <Badge variant="secondary">Next.js</Badge>
+                <Badge variant="secondary">Vue.js / Nuxt.js</Badge>
               </div>
             </div>
           </motion.div>
@@ -99,9 +96,7 @@ export default function About() {
                 <CardContent className="p-0">
                   <highlight.icon className="h-8 w-8 text-primary mb-4" />
                   <h4 className="font-semibold mb-2">{highlight.title}</h4>
-                  <p className="text-sm text-muted-foreground">
-                    {highlight.description}
-                  </p>
+                  <p className="text-sm text-muted-foreground">{highlight.description}</p>
                 </CardContent>
               </Card>
             ))}

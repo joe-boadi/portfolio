@@ -7,20 +7,22 @@ import { Calendar, MapPin } from "lucide-react";
 
 const experiences = [
   {
+    title: "Software Engineer",
+    company: "Pandora Software Consulting Ltd.",
+    location: "Accra, Ghana",
+    period: "2026 - Present",
+    description:
+      "Frontend/Mobile development for enterprise applications using React / React Native, and TypeScript. Mentoring developers and establishing best practices.",
+    technologies: ["React", "React Native", "TypeScript", "C#", "RESTful APIs", "GraphQL"],
+  },
+  {
     title: "Frontend Engineer",
     company: "AmaliTech",
     location: "Cologne, Germany",
-    period: "2024 - Present",
+    period: "2024 - 2026",
     description:
       "Frontend development for enterprise applications using Vue.js, React, and TypeScript. Mentoring developers and establishing best practices.",
-    technologies: [
-      "Vue.js",
-      "React",
-      "TypeScript",
-      "Next.js",
-      "Tailwind CSS",
-      "GraphQL",
-    ],
+    technologies: ["Vue.js", "React", "TypeScript", "Next.js", "Tailwind CSS", "GraphQL"],
   },
   {
     title: "Frontend Developer",
@@ -29,24 +31,16 @@ const experiences = [
     period: "2023 - 2024",
     description:
       "Developed responsive web applications and improved performance by 40%. Collaborated with UX/UI designers to implement pixel-perfect designs.",
-    technologies: [
-      "React",
-      "Vue.js",
-      "JavaScript",
-      "SCSS",
-      "Webpack",
-      "Jest",
-      "Git",
-    ],
+    technologies: ["React", "Vue.js", "TypeScript", "SCSS", "Webpack", "Jest", "Git"],
   },
   {
-    title: "Research Information Lead",
+    title: "Research Information Lead / Developer",
     company: "TechProdigies Club, UMaT",
     location: "Tarkwa, Ghana",
     period: "2022 - 2023",
     description:
       "Co-led Groundbreaking IoT Projects: Successfully co-led the research and development of innovative IoT projects, earning cash prizes.",
-    technologies: ["IoT", "Python", "JavaScript", "Raspberry Pi"],
+    technologies: ["IoT", "Python", "TypeScript", "React/React Native", "Next.js", "Raspberry Pi"],
   },
 ];
 
@@ -61,12 +55,10 @@ export default function Experience() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-            Work Experience
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-bold mb-4">Work Experience</h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            My professional journey in frontend development, building scalable
-            applications and leading development teams.
+            My professional journey in software development, building scalable applications and
+            leading development teams.
           </p>
         </motion.div>
 
@@ -83,12 +75,8 @@ export default function Experience() {
                 <CardHeader>
                   <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                     <div>
-                      <CardTitle className="text-xl">
-                        {experience.title}
-                      </CardTitle>
-                      <p className="text-lg font-semibold text-primary">
-                        {experience.company}
-                      </p>
+                      <CardTitle className="text-xl">{experience.title}</CardTitle>
+                      <p className="text-lg font-semibold text-primary">{experience.company}</p>
                     </div>
                     <div className="flex flex-col sm:items-end gap-2">
                       <div className="flex items-center text-muted-foreground">
@@ -103,9 +91,7 @@ export default function Experience() {
                   </div>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-muted-foreground mb-4">
-                    {experience.description}
-                  </p>
+                  <p className="text-muted-foreground mb-4">{experience.description}</p>
                   <div className="flex flex-wrap gap-2">
                     {experience.technologies.map((tech) => (
                       <Badge key={tech} variant="outline">

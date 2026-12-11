@@ -28,22 +28,26 @@ export default function Hero() {
               Hi, I'm <span className="text-primary">Kwadjo Boadi-Mantey</span>
             </h1>
             <h2 className="text-xl sm:text-2xl lg:text-3xl text-muted-foreground mt-4">
-              Frontend Developer
+              Software Engineer | Frontend and Mobile App Developer
             </h2>
             <p className="text-lg text-muted-foreground mt-6 max-w-2xl">
-              I specialize in building exceptional digital experiences with
-              Vue.js, React, Next.js, and TypeScript. Currently crafting
-              innovative solutions at AmaliTech.
+              I specialise in building exceptional digital experiences with Vue.js, React, Next.js,
+              and TypeScript. Currently crafting innovative solutions at Pandora Software Consulting
+              Ltd and freelancing.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
               <Button size="lg" onClick={scrollToAbout}>
                 Learn More
                 <ArrowDown className="ml-2 h-4 w-4" />
               </Button>
-              <Link href="/CV.pdf" download={"CV.pdf"} target="_blank">
+              <Link
+                href="/Kwadjo_Boadi-Mantey_CV_.pdf"
+                download={"Kwadjo_Boadi-Mantey_CV_.pdf"}
+                target="_blank"
+              >
                 <Button variant="outline" size="lg">
                   <Download className="mr-2 h-4 w-4" />
-                  Download Resume
+                  Download Resume/CV
                 </Button>
               </Link>
             </div>

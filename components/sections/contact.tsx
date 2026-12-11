@@ -9,15 +9,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { motion } from "framer-motion";
-import {
-  Mail,
-  Phone,
-  MapPin,
-  Send,
-  Github,
-  Linkedin,
-  Twitter,
-} from "lucide-react";
+import { Mail, Phone, MapPin, Send, Rocket, Github, Linkedin, Twitter } from "lucide-react";
 
 const contactInfo = [
   {
@@ -56,6 +48,11 @@ const socialLinks = [
     label: "Twitter",
     href: "https://x.com/joeboadiDev_",
   },
+  {
+    icon: Rocket,
+    label: "BlueSky",
+    href: "https://bsky.app/profile/joeboadi1.bsky.social",
+  },
 ];
 
 export default function Contact() {
@@ -68,9 +65,7 @@ export default function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { toast } = useToast();
 
-  const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
-  ) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData((prev) => ({
       ...prev,
       [e.target.name]: e.target.value,
@@ -105,8 +100,8 @@ export default function Contact() {
         >
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">Get In Touch</h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            I'm always open to discussing new opportunities, interesting
-            projects, or just having a chat about web development.
+            I'm always open to discussing new opportunities, interesting projects, or just having a
+            chat about web development.
           </p>
         </motion.div>
 
@@ -122,9 +117,8 @@ export default function Contact() {
             <div>
               <h3 className="text-2xl font-semibold mb-6">Let's Connect</h3>
               <p className="text-muted-foreground mb-8">
-                Whether you have a project in mind, want to collaborate, or just
-                want to say hello, I'd love to hear from you. Feel free to reach
-                out through any of the channels below.
+                Whether you have a project in mind, want to collaborate, or just want to say hello,
+                I'd love to hear from you. Feel free to reach out through any of the channels below.
               </p>
             </div>
 
@@ -185,10 +179,7 @@ export default function Contact() {
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label
-                        htmlFor="name"
-                        className="block text-sm font-medium mb-2"
-                      >
+                      <label htmlFor="name" className="block text-sm font-medium mb-2">
                         Name *
                       </label>
                       <Input
@@ -201,10 +192,7 @@ export default function Contact() {
                       />
                     </div>
                     <div>
-                      <label
-                        htmlFor="email"
-                        className="block text-sm font-medium mb-2"
-                      >
+                      <label htmlFor="email" className="block text-sm font-medium mb-2">
                         Email *
                       </label>
                       <Input
@@ -220,10 +208,7 @@ export default function Contact() {
                   </div>
 
                   <div>
-                    <label
-                      htmlFor="subject"
-                      className="block text-sm font-medium mb-2"
-                    >
+                    <label htmlFor="subject" className="block text-sm font-medium mb-2">
                       Subject *
                     </label>
                     <Input
@@ -237,10 +222,7 @@ export default function Contact() {
                   </div>
 
                   <div>
-                    <label
-                      htmlFor="message"
-                      className="block text-sm font-medium mb-2"
-                    >
+                    <label htmlFor="message" className="block text-sm font-medium mb-2">
                       Message *
                     </label>
                     <Textarea
@@ -254,11 +236,7 @@ export default function Contact() {
                     />
                   </div>
 
-                  <Button
-                    type="submit"
-                    className="w-full"
-                    disabled={isSubmitting}
-                  >
+                  <Button type="submit" className="w-full" disabled={isSubmitting}>
                     {isSubmitting ? (
                       "Sending..."
                     ) : (

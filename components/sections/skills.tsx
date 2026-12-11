@@ -1,17 +1,17 @@
-"use client"
+"use client";
 
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { Progress } from "@/components/ui/progress"
-import { motion } from "framer-motion"
-import { Code, Palette, Database, Wrench, Globe, Smartphone } from "lucide-react"
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Progress } from "@/components/ui/progress";
+import { motion } from "framer-motion";
+import { Code, Palette, Database, Wrench, Globe, Smartphone } from "lucide-react";
 
 const skillCategories = [
   {
     title: "Frontend Frameworks",
     icon: Code,
     skills: [
-      { name: "Vue.js", level: 95 },
       { name: "React", level: 90 },
+      { name: "React Native", level: 85 },
       { name: "Next.js", level: 88 },
       { name: "Nuxt.js", level: 85 },
     ],
@@ -20,10 +20,10 @@ const skillCategories = [
     title: "Languages",
     icon: Globe,
     skills: [
-      { name: "TypeScript", level: 92 },
+      { name: "TypeScript", level: 90 },
       { name: "JavaScript", level: 95 },
-      { name: "HTML5", level: 98 },
-      { name: "CSS3", level: 90 },
+      { name: "C#", level: 70 },
+      { name: "Python", level: 80 },
     ],
   },
   {
@@ -40,7 +40,7 @@ const skillCategories = [
     title: "Backend & Database",
     icon: Database,
     skills: [
-      { name: "Node.js", level: 75 },
+      { name: "Node.js / Express.js", level: 75 },
       { name: "GraphQL", level: 70 },
       { name: "REST APIs", level: 85 },
       { name: "PostgreSQL", level: 65 },
@@ -61,12 +61,12 @@ const skillCategories = [
     icon: Smartphone,
     skills: [
       { name: "Progressive Web Apps", level: 85 },
-      { name: "React Native", level: 70 },
+      { name: "React Native", level: 85 },
       { name: "Ionic", level: 65 },
-      { name: "Capacitor", level: 60 },
+      { name: "Expo", level: 80 },
     ],
   },
-]
+];
 
 export default function Skills() {
   return (
@@ -81,8 +81,8 @@ export default function Skills() {
         >
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">Skills & Technologies</h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            My technical expertise spans across modern frontend technologies, with a focus on creating performant and
-            accessible web applications.
+            My technical expertise spans across modern frontend technologies, with a focus on
+            creating performant and accessible web applications.
           </p>
         </motion.div>
 
@@ -121,5 +121,5 @@ export default function Skills() {
         </div>
       </div>
     </section>
-  )
+  );
 }

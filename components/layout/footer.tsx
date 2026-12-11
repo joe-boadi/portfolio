@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Github, Linkedin, Twitter, Mail } from "lucide-react";
+import { Github, Linkedin, Twitter, Mail, Rocket } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -9,8 +9,8 @@ export default function Footer() {
           <div>
             <h3 className="text-lg font-semibold mb-4">Kwadjo Boadi-Mantey</h3>
             <p className="text-muted-foreground">
-              Frontend Developer passionate about creating exceptional user
-              experiences with modern web technologies.
+              Software (Frontend) Developer passionate about creating exceptional user experiences
+              with modern web technologies.
             </p>
           </div>
 
@@ -69,6 +69,13 @@ export default function Footer() {
                 <Twitter className="h-6 w-6" />
               </Link>
               <Link
+                href="https://bsky.app/profile/joeboadi1.bsky.social"
+                className="text-muted-foreground hover:text-primary transition-colors"
+                aria-label="BlueSky"
+              >
+                <Rocket className="h-6 w-6" />
+              </Link>
+              <Link
                 href="mailto:manteykwadjo@gmail.com"
                 className="text-muted-foreground hover:text-primary transition-colors"
                 aria-label="Email"
@@ -80,10 +87,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t mt-8 pt-8 text-center text-muted-foreground">
-          <p>
-            &copy; {new Date().getFullYear()} Kwadjo Boadi-Mantey. All rights
-            reserved.
-          </p>
+          <p>&copy; {new Date().getFullYear()} Kwadjo Boadi-Mantey. All rights reserved.</p>
         </div>
       </div>
     </footer>

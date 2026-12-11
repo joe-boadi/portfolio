@@ -25,7 +25,7 @@ const education = [
 
 const certifications = [
   {
-    title: "AWS Ceertified Cloud Practitioner",
+    title: "AWS Certified Cloud Practitioner",
     issuer: "Amazon Web Services",
     date: "2024",
     credentialId: "AWS",
@@ -62,12 +62,10 @@ export default function Education() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-            Education & Certifications
-          </h2>
+          <h2 className="text-3xl sm:text-4xl font-bold mb-4">Education & Certifications</h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            My academic background and professional certifications that support
-            my expertise in frontend development.
+            My academic background and professional certifications that support my expertise in
+            software (frontend) development.
           </p>
         </motion.div>
 
@@ -91,9 +89,7 @@ export default function Education() {
                   <div key={index} className="space-y-4">
                     <div>
                       <h3 className="text-lg font-semibold">{edu.degree}</h3>
-                      <p className="text-primary font-medium">
-                        {edu.institution}
-                      </p>
+                      <p className="text-primary font-medium">{edu.institution}</p>
                       <p className="text-muted-foreground">
                         {edu.period} • GPA: {edu.gpa}
                       </p>
@@ -134,9 +130,7 @@ export default function Education() {
                   {achievements.map((achievement, index) => (
                     <li key={index} className="flex items-start gap-3">
                       <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0" />
-                      <span className="text-muted-foreground">
-                        {achievement}
-                      </span>
+                      <span className="text-muted-foreground">{achievement}</span>
                     </li>
                   ))}
                 </ul>
@@ -162,20 +156,11 @@ export default function Education() {
             <CardContent>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 {certifications.map((cert, index) => (
-                  <div
-                    key={index}
-                    className="text-center p-4 border rounded-lg"
-                  >
+                  <div key={index} className="text-center p-4 border rounded-lg">
                     <h3 className="font-semibold mb-2">{cert.title}</h3>
-                    <p className="text-primary font-medium mb-1">
-                      {cert.issuer}
-                    </p>
-                    <p className="text-muted-foreground text-sm mb-2">
-                      {cert.date}
-                    </p>
-                    <p className="text-xs text-muted-foreground">
-                      ID: {cert.credentialId}
-                    </p>
+                    <p className="text-primary font-medium mb-1">{cert.issuer}</p>
+                    <p className="text-muted-foreground text-sm mb-2">{cert.date}</p>
+                    <p className="text-xs text-muted-foreground">ID: {cert.credentialId}</p>
                   </div>
                 ))}
               </div>
